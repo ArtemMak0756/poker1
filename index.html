@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EPT Events</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<header class="header">
+  <div class="header__container">
+
+    <a href="index.html" class="header__logo">
+      <span class="header__logo-mark">EPT</span>
+      <span class="header__logo-text">Events</span>
+    </a>
+
+    <nav class="header__nav">
+      <a href="#about" class="header__nav-item">About</a>
+      <a href="#schedule" class="header__nav-item">Schedule</a>
+      <a href="#cities" class="header__nav-item">Cities</a>
+      <a href="#faq" class="header__nav-item">FAQ</a>
+    </nav>
+
+    <button class="header__burger" id="burgerBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="header__mobile" id="mobileMenu">
+      <nav class="header__mobile-nav">
+        <a href="#about" class="header__mobile-item">About</a>
+        <a href="#schedule" class="header__mobile-item">Schedule</a>
+        <a href="#cities" class="header__mobile-item">Cities</a>
+        <a href="#faq" class="header__mobile-item">FAQ</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero__container">
+      <div class="hero__text">
+        <h1 class="hero__title">
+          European Poker Tour<br>
+          Offline Events 2025–2026
+        </h1>
+
+        <p class="hero__subtitle">
+          Explore the complete schedule of Europe’s premier offline poker
+          festivals. Dates, destinations, key tournaments — everything you
+          need in one place.
+        </p>
+
+        <a href="#schedule" class="hero__btn">View Schedule</a>
+      </div>
+
+
+      <div class="hero__bg">
+        <img src="./images/hero-imge.png" alt="">
+      </div>
+
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="about__container">
+
+      <h2 class="about__title">About This Platform</h2>
+
+      <p class="about__subtitle">
+        A dedicated information hub covering the full European Poker Tour
+        offline circuit — schedules, cities, event breakdowns, and expert insights.
+      </p>
+
+      <div class="about__benefits">
+
+        <div class="about__card">
+          <h3 class="about__card-title">Official Event Tracking</h3>
+          <p class="about__card-text">
+            Stay updated with accurate dates, locations, festival structures,
+            and announcements across all EPT stops.
+          </p>
+          <span class="about__badge">Real-Time Info</span>
+        </div>
+
+        <div class="about__card">
+          <h3 class="about__card-title">City & Venue Guides</h3>
+          <p class="about__card-text">
+            Explore each host city with curated highlights, venue overviews,
+            travel tips, and logistical essentials for visitors.
+          </p>
+          <span class="about__badge">City Insights</span>
+        </div>
+
+        <div class="about__card">
+          <h3 class="about__card-title">EPT Festival Overview</h3>
+          <p class="about__card-text">
+            Get structured summaries of key tournaments, event formats,
+            and festival calendars — clear and easy to navigate.
+          </p>
+          <span class="about__badge">Tournament Data</span>
+        </div>
+
+      </div>
+
+      <div class="about__content">
+
+        <div class="about__row">
+          <div class="about__icon">🎯</div>
+          <p>
+            Our mission is to make the European Poker Tour more accessible for fans,
+            travelers, media, and players by compiling verified event details in one
+            streamlined platform. The EPT is one of the most iconic offline poker
+            festival circuits in the world, attracting thousands of participants each season.
+            <span class="about__tag">Trusted Source</span>
+          </p>
+        </div>
+
+        <div class="about__row">
+          <div class="about__icon">⚡</div>
+          <p>
+            This platform operates independently as an informational resource.
+            We do not host, manage, or facilitate poker games — our focus is to deliver
+            clear, structured, and up-to-date coverage of EPT stops for informational
+            and educational purposes only.
+            <span class="about__tag">Independent Platform</span>
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="schedule" id="schedule">
+    <div class="schedule__container">
+
+      <h2 class="schedule__title">EPT Schedule 2025–2026</h2>
+      <p class="schedule__subtitle">
+        Explore the full list of upcoming European Poker Tour offline stops — dates, cities, and festival details.
+      </p>
+
+      <div class="schedule__grid">
+
+        <article class="event-card">
+          <div class="event-card__image-wrap">
+            <img src="images/ept-image1.png" alt="EPT Barcelona" class="event-card__image">
+          </div>
+          <div class="event-card__content">
+            <h3 class="event-card__title">EPT Barcelona</h3>
+            <p class="event-card__date">August 18–31, 2025</p>
+            <a href="barcelona.html" class="event-card__btn">View Details</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__image-wrap">
+            <img src="images/ept-image2.png" alt="EPT Malta" class="event-card__image">
+          </div>
+          <div class="event-card__content">
+            <h3 class="event-card__title">EPT Malta</h3>
+            <p class="event-card__date">October 1-12, 2025</p>
+            <a href="malta.html" class="event-card__btn">View Details</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__image-wrap">
+            <img src="images/ept-image3.png" alt="EPT Prague" class="event-card__image">
+          </div>
+          <div class="event-card__content">
+            <h3 class="event-card__title">EPT Prague</h3>
+            <p class="event-card__date">December 3-14, 2025</p>
+            <a href="prague.html" class="event-card__btn">View Details</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__image-wrap">
+            <img src="images/ept-image4.png" alt="EPT Paris" class="event-card__image">
+          </div>
+          <div class="event-card__content">
+            <h3 class="event-card__title">EPT Paris</h3>
+            <p class="event-card__date">February 9–12, 2026</p>
+            <a href="paris.html" class="event-card__btn">View Details</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__image-wrap">
+            <img src="images/ept-image6.png" alt="EPT Monte-Carlo" class="event-card__image">
+          </div>
+          <div class="event-card__content">
+            <h3 class="event-card__title">EPT Monte-Carlo</h3>
+            <p class="event-card__date">April 24 – May 5, 2026</p>
+            <a href="carlo.html" class="event-card__btn">View Details</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__image-wrap">
+            <img src="images/ept-image5.png" alt="Spin & Go Championship Live" class="event-card__image">
+          </div>
+          <div class="event-card__content">
+            <h3 class="event-card__title">Spin & Go Championship Live</h3>
+            <p class="event-card__date">February 23 – 26, 2026</p>
+            <a href="spin.html" class="event-card__btn">View Details</a>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="tour">
+    <div class="tour__container">
+
+      <div class="tour__header">
+        <h2 class="tour__title">What Is the European Poker Tour?</h2>
+        <p class="tour__subtitle">
+          A globally recognized offline poker circuit known for its prestige,
+          world-class venues, and high-level festival experiences.
+        </p>
+      </div>
+
+      <div class="tour__features">
+
+        <div class="tour__feature">
+          <div class="tour__icon">🏆</div>
+          <h3 class="tour__feature-title">Prestigious Circuit</h3>
+          <p class="tour__feature-text">
+            One of the most respected live poker series in the world, attracting
+            thousands of players across Europe every season.
+          </p>
+        </div>
+
+        <div class="tour__feature">
+          <div class="tour__icon">🌐</div>
+          <h3 class="tour__feature-title">International Destinations</h3>
+          <p class="tour__feature-text">
+            Hosted in iconic European cities such as Barcelona, Prague,
+            Paris, Monte-Carlo, and more.
+          </p>
+        </div>
+
+        <div class="tour__feature">
+          <div class="tour__icon">📈</div>
+          <h3 class="tour__feature-title">Festival Format</h3>
+          <p class="tour__feature-text">
+            Multi-day events featuring a wide selection of tournaments,
+            from high rollers to beginner-friendly games.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="tour__content">
+        <div class="tour__line"></div>
+
+        <p>
+          Established as one of the premier offline poker events worldwide,
+          the European Poker Tour delivers professional tournament structures,
+          vibrant local atmospheres, and unforgettable live experiences for
+          both newcomers and seasoned competitors.
+        </p>
+
+        <p>
+          Each stop offers its own unique cultural elements and venue layouts,
+          creating a diverse and immersive journey throughout the season.
+          Whether you're a player, a traveler, or simply following the action,
+          the EPT remains a benchmark of excellence in the world of live poker.
+        </p>
+      </div>
+
+    </div>
+  </section>
+  <section class="cities" id="cities">
+    <div class="cities__container">
+
+      <h2 class="cities__title">EPT Host Cities</h2>
+      <p class="cities__subtitle">
+        Explore the unique atmosphere, culture, and iconic venues of each European Poker Tour destination.
+      </p>
+
+      <div class="cities__grid">
+
+        <div class="city">
+          <div class="city__image-wrap">
+            <img src="images/barcelona.png" alt="Barcelona" class="city__image">
+          </div>
+          <div class="city__overlay"></div>
+          <h3 class="city__name">Barcelona</h3>
+        </div>
+
+        <div class="city">
+          <div class="city__image-wrap">
+            <img src="images/malta.png" alt="Malta" class="city__image">
+          </div>
+          <div class="city__overlay"></div>
+          <h3 class="city__name">Malta</h3>
+        </div>
+
+        <div class="city">
+          <div class="city__image-wrap">
+            <img src="images/prague.png" alt="Prague" class="city__image">
+          </div>
+          <div class="city__overlay"></div>
+          <h3 class="city__name">Prague</h3>
+        </div>
+
+        <div class="city">
+          <div class="city__image-wrap">
+            <img src="images/paris.png" alt="Paris" class="city__image">
+          </div>
+          <div class="city__overlay"></div>
+          <h3 class="city__name">Paris</h3>
+        </div>
+
+        <div class="city">
+          <div class="city__image-wrap">
+            <img src="images/carlo.png" alt="Monte-Carlo" class="city__image">
+          </div>
+          <div class="city__overlay"></div>
+          <h3 class="city__name">Monte-Carlo</h3>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="faq" id="faq">
+    <div class="faq__container">
+
+      <h2 class="faq__title">Frequently Asked Questions</h2>
+      <p class="faq__subtitle">
+        Quick answers to the most common questions about the European Poker Tour and this platform.
+      </p>
+
+      <div class="faq__list">
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>What is the European Poker Tour?</span>
+            <div class="faq__icon"></div>
+          </button>
+          <div class="faq__answer">
+            The European Poker Tour (EPT) is one of the most prestigious offline poker circuits in the world,
+            featuring internationally recognized festivals.
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>Is this the official EPT website?</span>
+            <div class="faq__icon"></div>
+          </button>
+          <div class="faq__answer">
+            No. This platform is an independent informational resource providing structured schedules,
+            city guides, and event summaries.
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>Can I register for tournaments here?</span>
+            <div class="faq__icon"></div>
+          </button>
+          <div class="faq__answer">
+            No. We do not host or manage registrations. Registration must be completed via official event channels.
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>How often is the schedule updated?</span>
+            <div class="faq__icon"></div>
+          </button>
+          <div class="faq__answer">
+            Our team updates event information regularly to ensure accuracy throughout the season.
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>Who is allowed to use this website?</span>
+            <div class="faq__icon"></div>
+          </button>
+          <div class="faq__answer">
+            This website and all related event information are intended only for users aged 21+.
+            If you are under 21, you must not use this platform.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer__top">
+
+    <div class="footer__col">
+      <h3 class="footer__col-title">About:</h3>
+      <ul class="footer__links">
+        <li><a href="security.html">Security & Integrity</a></li>
+        <li><a href="terms.html">Terms & Conditions</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="rules.html">Tournament Rules</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__brands">
+      <p class="footer__brand-note">
+        <a href="https://www.nhfournier.es/en/" target="_blank">
+          <img src="./images/link3-1.png" alt="">
+        </a>
+
+      </p>
+
+      <div class="footer__icons">
+        <img src="./images/link2.png" alt="RG Check" />
+        <a href="https://responsiblegambling.org/for-industry/rg-check-accreditation/" target="_blank">
+          <img src="./images/link3.png" alt="Fournier" />
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    <p class="footer__copy">
+      Copyright © 2025, Rational Intellectual Holdings Limited.
+      All rights reserved. Global Poker Tours Limited, Douglas Bay Complex,
+      King Edward Road, Onchan, Isle of Man IM3 1DZ.
+      <a href="https://www.begambleaware.org">www.begambleaware.org</a>
+    </p>
+
+    <p class="footer__policies">
+      <a href="cookie.html">Cookie Policy</a> | <a href="#">Privacy Preferences</a>
+    </p>
+  </div>
+</footer>
+
+
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner__container">
+
+    <p class="cookie-banner__text">
+      We use cookies to improve your browsing experience, analyze traffic, and
+      ensure essential site functionality. By staying on this website, you agree
+      to our use of cookies. <a href="cookie.html">Learn more</a>
+    </p>
+
+    <div class="cookie-banner__buttons">
+      <button class="cookie-btn cookie-btn--secondary" id="cookieDecline">Essential Only</button>
+      <button class="cookie-btn cookie-btn--primary" id="cookieAccept">Accept All</button>
+    </div>
+
+  </div>
+</div>
+<div class="age-overlay" id="ageOverlay">
+  <div class="age-popup">
+
+    <h2 class="age-title">This website is for 21+ users only</h2>
+
+    <p class="age-text">
+      To continue, please confirm that you are at least 21 years old.
+    </p>
+
+    <div class="age-buttons">
+      <button class="age-btn age-btn--yes" id="ageConfirm">Yes, I am 21+</button>
+      <button class="age-btn age-btn--no" id="ageDecline">No, I am under 21</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
